@@ -1,3 +1,7 @@
+Name : SHUAIB AHMED
+
+Registration: 24UG00560
+
 # TechHub - Technology News Portal
 
 TechHub is a PHP and MySQL technology news website.
